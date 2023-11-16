@@ -4,8 +4,7 @@ Welcome to the Capstone 23-24 wiki, dedicated to automating accessibility and in
 
 ## Mission Statement
 
-This capstone project is driven by my commitment to advancing accessibility and inclusivity in both digital and physical settings. My mission is to develop a comprehensive framework or online accessibility resource that caters to the unique needs of individuals with disabilities. Through diligent research, evaluation, and collaboration, I aim to create a more accessible world for all.
-
+This capstone mission is rooted in my commitment to revolutionizing accessibility in organizational environments through the automation of desktop creation. My goal is to develop a comprehensive framework that enhances desktop accessibility within enterprise virtualization applications. By employing automation and empowering users to specify their accessibility preferences during desktop creation, I aim to contribute to a more inclusive digital workspace. Through collaborative efforts and leveraging cutting-edge technologies, this project seeks to establish a scalable and adaptable solution for advancing accessibility in diverse organizational settings.
 ## Table of Contents
 
 ### (From previous REPO)
