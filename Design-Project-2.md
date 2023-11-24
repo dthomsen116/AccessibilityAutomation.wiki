@@ -8,9 +8,9 @@ Before going into the build doc, I would like to state what the objectives of th
 - [x] Configure the Domain Controller to have Active Directory Services enabled and join the client to the domain
 - [x] Create named administrator and client-level users
 - [x] Take a Base snapshot of the domain Virtual Machines to have a baseline of operation.
-- [] Explore GPO for automation of user creation. 
-- [] Look into the Automation of VM creation within ProxMox
-- [] Look into CLI notation for accessibility settings within Windows.
+- [ ] Explore GPO for automation of user creation. 
+- [ ] Look into the Automation of VM creation within ProxMox
+- [ ] Look into CLI notation for accessibility settings within Windows.
 
 # Build Doc
 
