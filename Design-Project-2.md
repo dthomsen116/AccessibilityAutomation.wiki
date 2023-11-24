@@ -20,4 +20,11 @@ Before going into the build doc, I would like to state what the objectives of th
 
 ![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/5ccc59b7-e574-4752-8bc4-a8c37ddae89d)
 
+![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/82c4b23f-c7da-414a-bcbf-9049cc65217f)
+
+![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/7108c079-8f29-48f0-b1ba-cee2c85aecdc)
+
+![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/37421dfd-a7c2-4283-8682-06b678b62165)
+
+![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/e884bf79-bb56-40ff-b922-df2ca12b602c)
 
