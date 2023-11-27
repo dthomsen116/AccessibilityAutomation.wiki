@@ -9,7 +9,9 @@ Before going into the build doc, I would like to state what the objectives of th
 - [x] Create named administrator and client-level users
 - [x] Take a Base snapshot of the domain Virtual Machines to have a baseline of operation.
 - [ ] Explore GPO for automation of user creation. 
-- [ ] Look into the Automation of VM creation within ProxMox
+- [ ] Look into the Automation of VM creation within ProxMox using python
+> - [ ] [ProxMoxer](https://github.com/proxmoxer/proxmoxer)
+> - [ ] [ProxMoxia](https://github.com/baseblack/Proxmoxia)
 - [ ] Look into CLI notation for accessibility settings within Windows.
 
 # Build Doc
