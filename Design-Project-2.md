@@ -22,7 +22,6 @@ Before going into the build doc, I would like to state what the objectives of th
 
 > - [ ] [cv4pve-api-powershell](https://raw.githack.com/Corsinvest/cv4pve-api-powershell/master/doc/index.html#New-PveNodesLxcTemplate)
 
-- [ ] Look into CLI notation for accessibility settings within Windows.
 
 # Build Doc
 
