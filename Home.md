@@ -9,6 +9,6 @@ This capstone mission is rooted in my commitment to revolutionizing accessibilit
 
 ### (From previous REPO)
 - [Source Documentation](https://github.com/dthomsen116/Capstone23-24/wiki/Sources)
-- [Project Board](https://github.com/users/dthomsen116/projects/5)
+- [Project Board](https://github.com/users/dthomsen116/projects/6/views/2)
 
 Explore the sections above to access valuable resources and information related to the capstone project.
