@@ -1,4 +1,4 @@
-# Sprint X - [Sprint Name]
+# Sprint 4 - [GPO and Polish]
 
 ## Overview
 
