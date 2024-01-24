@@ -5,6 +5,7 @@
 - **Start Date:** [1/22/24]
 - **End Date:** [2/11/24]
 - **Duration:** [2 Weeks]
+- **Kanban Link** [[HERE](https://github.com/users/dthomsen116/projects/6)]
 
 ## Deliverable Statements
 
