@@ -18,10 +18,7 @@
   > - Installing HyperV within Proxmox is a choice made in regards to scalability. Proxmox is an open-source Virtual Environment which is utilized in home environments or personal projects (hence why I have been using it for a while).
   > -  HyperV is used more commonly in organizational environments and I believe will help deal with the issues of scalability. 
   > -  Another benefit to using HyperV is very easy integration with PowerCLI. This is both easier and more stable than using an additional open-source tool ([proxmoxer Python Wrapper](https://github.com/proxmoxer/proxmoxer))
-  > - 
-  > - 
-  > - 
-  > - 
+
 
   - **Week 2:**
     - [Brief summary of achievements and challenges]
