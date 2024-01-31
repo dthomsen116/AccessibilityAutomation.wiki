@@ -21,18 +21,27 @@
 
 
   - **Week 2:**
-    - [Brief summary of achievements and challenges]
-  - ...
-  - **Week n:**
-    - [Brief summary of achievements and challenges]
+  > - Work on Configuring a whole bunch of services
+  >> - AD
+  >> - DNS 
+  >> - Domain Joining
+  >> - HyperV
+  >> - NGINX
+  > - Create Base Snapshots and Create backups
+  > - Networking with Pfsense
+
+
+  - **Week 3:**
+  > - Working on Script Creation and Integration
+  > - Begin Work on web form and look into integration/interaction
 
 ## Sprint-Specific Tasks
 
-- [] **Task 1:** [Install HyperV nested in proxmox]
+- [x] **Task 1:** [Install HyperV nested in proxmox]
 - [] **Task 2:** [Begin Script work]
 - [] **Task 3:** [Create a Basic functional Script for common functions (add, delete, edit VMS)]
-- [] **Task 4:** [Deploy/Connect a web server to be utilized in Sprint 2]
-
+- [x] **Task 4:** [Deploy/Connect a web server to be utilized in Sprint 2]
+- [x] **Task 5:** [AD integration/Box Connections and Working DNS]
 
 ## Demonstration
 
