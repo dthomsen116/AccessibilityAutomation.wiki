@@ -34,14 +34,18 @@
   - **Week 3:**
   > - Working on Script Creation and Integration
   > - Begin Work on web form and look into integration/interaction
+  > - Sysprep a template windows box
+  > - Enable SSH to DC to enable easier DevOp Access. 
 
 ## Sprint-Specific Tasks
 
 - [x] **Task 1:** [Install HyperV nested in proxmox]
-- [] **Task 2:** [Begin Script work]
-- [] **Task 3:** [Create a Basic functional Script for common functions (add, delete, edit VMS)]
+- [x] **Task 2:** [Begin Script work]
+- [x] **Task 3:** [Create a Basic functional Script for common functions (add, delete, edit VMS)]
 - [x] **Task 4:** [Deploy/Connect a web server to be utilized in Sprint 2]
 - [x] **Task 5:** [AD integration/Box Connections and Working DNS]
+- [x] **Task 6:** [Create and Sysprep a windows box to use as a template for future deployments]
+- [] **Task 7:** [Clean up and final touches]
 
 ## Demonstration
 
