@@ -37,6 +37,9 @@
   > - Sysprep a template windows box
   > - Enable SSH to DC to enable easier DevOp Access. 
 
+ - **LAST:**
+ > - Looking into migration to another server for speed, access,  and financial reasoning 
+
 ## Sprint-Specific Tasks
 
 - [x] **Task 1:** [Install HyperV nested in proxmox]
@@ -45,34 +48,27 @@
 - [x] **Task 4:** [Deploy/Connect a web server to be utilized in Sprint 2]
 - [x] **Task 5:** [AD integration/Box Connections and Working DNS]
 - [x] **Task 6:** [Create and Sysprep a windows box to use as a template for future deployments]
-- [] **Task 7:** [Clean up and final touches]
+- [ ] **Task 7:** [Migrate to a Virtual Server. ]
+- [ ] **Task 8:** [Clean up and final touches]
 
 ## Demonstration
 
-- **Date:** [Demonstration Date]
+- **Date:** [TBD]
 - **Agenda:**
-  - Presentation of Completed Tasks
-  - Live Demonstration (if applicable)
-  - Feedback and Q&A
+  - Link will be here
 
 ## Reflection
 
 - **Successes:**
-  - [List of successful outcomes]
+  > - AD Creation and Base setup of the environment went well
+  > - Domain Joining and interconnections were working and had few issues.
+  > - Remote connection through VPN and/or a jump box/AD Client to allow remote work. 
 - **Challenges:**
-  - [List of challenges faced]
+  > - SSH was not working properly
+  > - Nested Virtualization through Proxmox was extremely slow and inefficient.
+  > - Running a server environment 24/7 in a home environment is expensive
 - **Improvements for Next Sprint:**
-  - [Suggestions for improvement]
+  > - Migration to a Virtual Server
+  > - Final Clean up before further Scripting and Web page work. 
 
-## Conclusion
 
-- **Lessons Learned:**
-  - [Key takeaways from the sprint]
-- **Next Steps:**
-  - [Plans for the next sprint]
-- **Acknowledgments:**
-  - [Recognition for team members' efforts]
-
----
-
-**Note:** Adjust the placeholders ([...]) with the specific details for each section. Feel free to add or modify sections as needed for your project.
