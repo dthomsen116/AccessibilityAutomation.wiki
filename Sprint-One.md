@@ -37,8 +37,8 @@
   > - Sysprep a template windows box
   > - Enable SSH to DC to enable easier DevOp Access. 
 
- - **LAST:**
- > - Looking into migration to another server for speed, access,  and financial reasoning 
+  - **LAST:**
+  > - Looking into migration to another server for speed, access,  and financial reasoning 
 
 ## Sprint-Specific Tasks
 
