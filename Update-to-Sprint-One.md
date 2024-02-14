@@ -12,11 +12,9 @@
 - **Daily/Nightly Updates:**
   - **Day 1:**
     - [SysPrep](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/SYS480%20-%20Milestone%202%20AD.pdf) of HyperV Server where capstone environment will be hosted. 
-  - **Week 2:**
+  - **Day 2:**
     - [Brief summary of achievements and challenges]
-  - ...
-  - **Week n:**
-    - [Brief summary of achievements and challenges]
+
 
 ## Sprint-Specific Tasks
 
@@ -57,5 +55,3 @@
   - [Recognition for team members' efforts]
 
 ---
-
-**Note:** Adjust the placeholders ([...]) with the specific details for each section. Feel free to add or modify sections as needed for your project.
