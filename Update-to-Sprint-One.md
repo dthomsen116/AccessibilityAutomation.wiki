@@ -12,20 +12,18 @@
 - **Daily/Nightly Updates:**
   - **Day 1:**
     - [SysPrep](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/SYS480%20-%20Milestone%202%20AD.pdf) of HyperV Server where capstone environment will be hosted. 
-  - **Day 2:**
-    - [Brief summary of achievements and challenges]
+  - **Day 2/3:**
+    - Worked with administration to work through a second migration as I was still having issues
+    - Hyper-V was not worth this trouble so after talking with Ryan Gillen, I was able to commandeer a spare ESXI that was having issues during [SYS-480](https://github.com/dthomsen116/SYS-480).
+    - Troubleshooting as well as a fresh install of ESXI on the system is the final environment where the rest of this project will take place. 
+  - **Day 4:** 
+    - The benefit to migrating to ESXI and VSphere is that I already have multiple Sys-prepped Virtual machines that I can migrate to the new Vcenter Server for easy setup of a new environment. 
+    - Quick deployment of a Firewall, Management box, and Domain Controller, as well as a Web Server.
+    - Domain Creation/Joining
+    - Custom creation of a vcenter server
 
 
-## Sprint-Specific Tasks
-
-- **Task 1:** [Sysprep and create a base snapshot for the HyperV Host server]
-
-![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/1b521c9e-57c2-4285-aa4c-58fce8f823cc)
-
-- **Task 2:** [Install Hyper-V] (took messing with CPU settings as usual with virtual nesting)
-
-![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/25873911-e78c-420a-9f8c-e99106769cc7)
-
+![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/558cb897-307a-4a08-8260-3faf01a38d8b)
 
 
 ## Demonstration
@@ -44,14 +42,5 @@
   - [List of challenges faced]
 - **Improvements for Next Sprint:**
   - [Suggestions for improvement]
-
-## Conclusion
-
-- **Lessons Learned:**
-  - [Key takeaways from the sprint]
-- **Next Steps:**
-  - [Plans for the next sprint]
-- **Acknowledgments:**
-  - [Recognition for team members' efforts]
 
 ---
