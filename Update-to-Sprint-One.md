@@ -25,6 +25,9 @@
 
 ![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/558cb897-307a-4a08-8260-3faf01a38d8b)
 
+![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/2b7655a6-4f3e-40e4-89c2-fe5ec6f7f671)
+
+
 
 ## Demonstration
 
