@@ -29,20 +29,13 @@
 
 
 
-## Demonstration
-
-- **Date:** [Demonstration Date]
-- **Agenda:**
-  - Presentation of Completed Tasks
-  - Live Demonstration (if applicable)
-  - Feedback and Q&A
-
 ## Reflection
 
 - **Successes:**
-  - [List of successful outcomes]
+  - Creation of Domain and VCenter Environment
 - **Challenges:**
-  - [List of challenges faced]
+  - Migration from Hyper-V overall was a drag but I believe this will work much better. 
+  - Unsure of if I will use PowerCLI or PyVMomi alongside Vcenter to create a running application. 
 - **Improvements for Next Sprint:**
   - [Suggestions for improvement]
 
