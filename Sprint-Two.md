@@ -2,9 +2,9 @@
 
 ## Overview
 
-- **Start Date:** [Start Date]
-- **End Date:** [End Date]
-- **Duration:** [Number of Weeks]
+- **Start Date:** [2/15/23]
+- **End Date:** [3/14/24]
+- **Duration:** [~4 Weeks]
 
 ## Kickoff Meeting
 
