@@ -33,6 +33,7 @@
 - [Google Sheets API for Powershell](https://jamesachambers.com/modify-google-sheets-using-powershell/)
 - [Windows 11 Settings](https://pureinfotech.com/windows-11-mssettings-uri-commands/) 
 - [Microsoft PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/) 
+- [PS Settings](https://learn.microsoft.com/en-us/windows/uwp/launch-resume/launch-settings-app)
   - ...
   - **Week 3:**
     - [Brief summary of achievements and challenges]
