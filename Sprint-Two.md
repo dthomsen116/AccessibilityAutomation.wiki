@@ -1,4 +1,4 @@
-# Sprint 2 - [Web Server and Form Integration]
+# Sprint 2 - [Form / Script Creation]
 
 ## Overview
 
