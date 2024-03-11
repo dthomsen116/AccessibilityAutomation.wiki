@@ -2,24 +2,16 @@
 
 ## Overview
 
-- **Start Date:** [Start Date]
-- **End Date:** [End Date]
-- **Duration:** [Number of Weeks]
+- **Start Date:** 03/04/24
+- **End Date:** 3/25/24
+- **Duration:** 3 Weeks 
 
-## Kickoff Meeting
-
-- **Date:** [Kickoff Meeting Date]
-- **Agenda:**
-  - Introduction to Sprint Goals and Objectives
-  - Review of Sprint Backlog
-  - Assigning Roles and Responsibilities
-  - Q&A
 
 ## Progress Reports
 
 - **Weekly Updates:**
   - **Week 1:**
-    - [Brief summary of achievements and challenges]
+    - Creation and Finalizing 
   - **Week 2:**
     - [Brief summary of achievements and challenges]
   - ...
