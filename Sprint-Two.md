@@ -3,17 +3,8 @@
 ## Overview
 
 - **Start Date:** [2/15/23]
-- **End Date:** [3/14/24]
+- **End Date:** [2/29/24]
 - **Duration:** [~4 Weeks]
-
-## Kickoff Meeting
-
-- **Date:** [Kickoff Meeting Date]
-- **Agenda:**
-  - Introduction to Sprint Goals and Objectives
-  - Review of Sprint Backlog
-  - Assigning Roles and Responsibilities
-  - Q&A
 
 ## Progress Reports
 
@@ -34,9 +25,11 @@
 - [Windows 11 Settings](https://pureinfotech.com/windows-11-mssettings-uri-commands/) 
 - [Microsoft PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/) 
 - [PS Settings](https://learn.microsoft.com/en-us/windows/uwp/launch-resume/launch-settings-app)
-  - ...
-  - **Week 3:**
-    - [Brief summary of achievements and challenges]
+  - **Week 3/4:**
+    - Learning and Understanding the Google Developer menu and interface. 
+    - Creating a python script that gathers the CSVs from the responses form and creates output files for each member with their selections.
+    - Next step is to create the settings changing script. 
+
 
 ## Sprint-Specific Tasks
 
