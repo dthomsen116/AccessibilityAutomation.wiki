@@ -1,4 +1,4 @@
-# Sprint 3 - [Ansibile and Environment Rollout]
+# Sprint 3 - [Creation and Deployment]
 
 ## Overview
 
@@ -6,12 +6,17 @@
 - **End Date:** 3/25/24
 - **Duration:** 3 Weeks 
 
+# Main Goal
+
+The main goal of this sprint is to create all of the deployment scripts as well as ensure smooth and operational functionality. 
 
 ## Progress Reports
 
 - **Weekly Updates:**
   - **Week 1:**
-    - Creation and Finalizing 
+    - Creation and Finalizing of the CSV creation script and Google API integration.
+    - Script located here: [LINK](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Capstone-Utils/CollectSheets.py)
+    - Takes in the rows of the responses file and creates a firstname.lastname.csv for each individual person so that responses can be stored and reused if necessary. 
   - **Week 2:**
     - [Brief summary of achievements and challenges]
   - ...
@@ -20,11 +25,10 @@
 
 ## Sprint-Specific Tasks
 
-- **Task 1:** [Description of Task 1]
-- **Task 2:** [Description of Task 2]
-- **Task 3:** [Description of Task 3]
-- ...
-- **Task n:** [Description of Task n]
+- **Task 1:** Create CSV Script
+- **Task 2:** Integrate that CSV into a deployment script
+- **Task 3:** Create a Driver file that unites all of the scripts and runs everything fluidly.
+- **Task 4:** Error corrections and Error Handling within the scripts. 
 
 ## Demonstration
 
@@ -43,15 +47,4 @@
 - **Improvements for Next Sprint:**
   - [Suggestions for improvement]
 
-## Conclusion
 
-- **Lessons Learned:**
-  - [Key takeaways from the sprint]
-- **Next Steps:**
-  - [Plans for the next sprint]
-- **Acknowledgments:**
-  - [Recognition for team members' efforts]
-
----
-
-**Note:** Adjust the placeholders ([...]) with the specific details for each section. Feel free to add or modify sections as needed for your project.
