@@ -27,6 +27,8 @@ The main goal of this sprint is to create the main driver file that will incorpo
     - Creation and Finalizing of the CSV creation script and Google API integration.
     - Script located here: [LINK](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Capstone-Utils/CollectSheets.py)
     - Takes in the rows of the responses file and creates a firstname.lastname.csv for each individual person so that responses can be stored and reused if necessary. 
+  - **Update 2:** 
+    - Updated the Kanban Board to more accurately depict the current work that is going on behind the scenes and can be found [HERE](https://github.com/users/dthomsen116/projects/6/views/1)
  
 ## Sprint-Specific Tasks
 
