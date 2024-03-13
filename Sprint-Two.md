@@ -36,22 +36,18 @@
 - **Task 1:** Create a Google form and link it to a Google Sheet
 - **Task 2:** Work with the API to create a separate sheet where the information is going to be saved in a neater/more easily accessible way.
 - **Task 3:** Manage the transport/import of the CSV files to ensure a working functionality.
-- ...
-- **Task n:** 
+
 
 ## Demonstration
 
-- **Date:** [Demonstration Date]
-- **Agenda:**
-  - Presentation of Completed Tasks
-  - Live Demonstration (if applicable)
-  - Feedback and Q&A
+![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/82582ebf-bcaa-4d81-be0f-f52775df1f78)
 
-## Reflection
+Gathering responses from Google Forms as a Google Sheet and creating a script to gather these users and store their inputs to be called upon later. 
 
-- **Successes:**
-  - [List of successful outcomes]
-- **Challenges:**
-  - [List of challenges faced]
-- **Improvements for Next Sprint:**
-  - [Suggestions for improvement]
+[CollectSheets.py](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Capstone-Utils/CollectSheets.py)
+
+![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/20d834f6-100d-4f78-9357-1c054d8fa70f)
+
+Must be sanitized and stored as firstname_lastname.csv
+
+![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/57130317-7758-40cc-b39b-147f09f60fb0)
