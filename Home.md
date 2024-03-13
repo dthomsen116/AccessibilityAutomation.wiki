@@ -13,5 +13,5 @@
 | Speed Sprint 1.5: Migration to Vsphere | [Link for Sprint One and a Half (resolved multiple prior issues)](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Update-to-Sprint-One) |
 | Sprint 2: Form / Script Creation | [Link for Sprint Two](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Sprint-Two) |
 | Sprint 3: Ansible and Environment Rollout | [Link for Sprint Three](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Sprint-Three)|
-| Sprint 4: GPO and Polish | [Link for Sprint Four](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Sprint-Four) |
+| Sprint 4: GPO and Reporting| [Link for Sprint Four](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Sprint-Four) |
 </div>
