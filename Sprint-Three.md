@@ -8,21 +8,26 @@
 
 # Main Goal
 
-The main goal of this sprint is to create all of the deployment scripts as well as ensure smooth and operational functionality. 
+The main goal of this sprint is to create the main driver file that will incorporate all of the previous functions. This driver file needs to have access to:
+
+- The VCenter server and be able to connect remotely via terminal
+
+![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/17ca35e2-057d-4967-aedb-04ccc2ecec06)
+
+
+- The Modules created within the [PSM1 File](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Capstone-Utils/PSUtils/cap-utils.psm1)
+
+- The CSV Files from the [CollectSheets.py File](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Capstone-Utils/CollectSheets.py)
+
 
 ## Progress Reports
 
-- **Weekly Updates:**
-  - **Week 1:**
+- **Updates:**
+  - **Update 1:**
     - Creation and Finalizing of the CSV creation script and Google API integration.
     - Script located here: [LINK](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Capstone-Utils/CollectSheets.py)
     - Takes in the rows of the responses file and creates a firstname.lastname.csv for each individual person so that responses can be stored and reused if necessary. 
-  - **Week 2:**
-    - [Brief summary of achievements and challenges]
-  - ...
-  - **Week n:**
-    - [Brief summary of achievements and challenges]
-
+ 
 ## Sprint-Specific Tasks
 
 - **Task 1:** Create CSV Script
