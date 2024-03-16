@@ -29,6 +29,10 @@ The main goal of this sprint is to create the main driver file that will incorpo
     - Takes in the rows of the responses file and creates a firstname.lastname.csv for each individual person so that responses can be stored and reused if necessary. 
   - **Update 2:** 
     - Updated the Kanban Board to more accurately depict the current work that is going on behind the scenes and can be found [HERE](https://github.com/users/dthomsen116/projects/6/views/1)
+  - **Update 3:**
+    - Requesting an additional drive for VM storage as there will be multiple clones within a testing environment
+    - Creating/SysPrepping the Base Windows 11 template to be cloned. (This was done previous however I am no longer using the same hypervisor and it was lost within the transfer
+    - Updating the [Modules File](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Driver-File-Modules-Needed)
  
 ## Sprint-Specific Tasks
 
