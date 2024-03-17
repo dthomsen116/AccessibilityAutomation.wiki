@@ -91,7 +91,13 @@ function ChangeHostname(){
 ## Create DNS Records for the new machine
 
 ```bash
-
+function DNSRecord(){
+    $vm = Get-VM -Name 'David-AD'
+    $zoneName = "capstone.local"
+    $recordName = $vm.guest.Hostname + "WorkEnv"
+    $ip = $vm.guest.IPAddress[0]
+    Invoke-VMScript -ScriptText "Add-DnsServerResourceRecordA -Name $recordName -ZoneName $zonename -AllowUpdateAny -IPv4Address $ip" -VM $vm -GuestCredential (Get-Credential) 
+}
 ```
 
 ## Create a Report based on the form intake 
