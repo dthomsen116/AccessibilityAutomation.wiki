@@ -52,10 +52,16 @@ The main goal of this sprint is to create the main driver file that will incorpo
 ## Reflection
 
 - **Successes:**
-  - [List of successful outcomes]
-- **Challenges:**
-  - [List of challenges faced]
+  - Created Modules
+  - Create runner file for clone creation and config
+- **Challenges/Needs to be done.:**
+  - Driver File needs to be put together and the settings changing function needs to be created.
+  - AD A Records are created, need to include PTR record. 
+  - Create a User/temp. password.
+  - Integrate the Runner Script into the Driver file
 - **Improvements for Next Sprint:**
-  - [Suggestions for improvement]
+  - Inplement GP and permissions and manage cleanup
+  - Polish and clean up 
+  - Report Creation
 
 
