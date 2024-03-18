@@ -41,13 +41,6 @@ The main goal of this sprint is to create the main driver file that will incorpo
 - **Task 3:** Create a Driver file that unites all of the scripts and runs everything fluidly.
 - **Task 4:** Error corrections and Error Handling within the scripts. 
 
-## Demonstration
-
-- **Date:** [Demonstration Date]
-- **Agenda:**
-  - Presentation of Completed Tasks
-  - Live Demonstration (if applicable)
-  - Feedback and Q&A
 
 ## Reflection
 
@@ -60,8 +53,24 @@ The main goal of this sprint is to create the main driver file that will incorpo
   - Create a User/temp. password.
   - Integrate the Runner Script into the Driver file
 - **Improvements for Next Sprint:**
-  - Inplement GP and permissions and manage cleanup
+  - Implement GP and permissions and manage cleanup
   - Polish and clean up 
   - Report Creation
+
+## Meeting Information
+Date: 3/18/24
+### Project Goals For this week:
+- Finish Runner File
+- Finish Module Creation
+- Fix Invoke Command issue
+- Add Domain Joining
+- Add User Creation/Temp Pass
+### Why? 
+The goal is to create an accessible application not just for the employees that need an environment, but additionally, to assist and create ease of access/troubleshooting for the IT Admin who will be operating and maintaining the application. 
+### End-goals?
+- Create an accessible application throughout the whole process. 
+ > - The IT Admin who has to run it should be able to use/manage it without any accessibility hindrances
+ > - The Employee filling out the form will have a fully customized and maintained workstation set to use the settings of their choosing. 
+ > - Implementing of this application within the hiring/onboarding process to push the accessibility management onto the workplace, rather than the individuals. 
 
 
