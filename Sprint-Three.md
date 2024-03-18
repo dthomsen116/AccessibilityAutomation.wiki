@@ -68,7 +68,7 @@ Date: 3/18/24
 ### Why? 
 The goal is to create an accessible application not just for the employees that need an environment, but additionally, to assist and create ease of access/troubleshooting for the IT Admin who will be operating and maintaining the application. 
 ### End-goals?
-- Create an accessible application throughout the whole process. 
+**Create an accessible application throughout the whole process.** 
  > - The IT Admin who has to run it should be able to use/manage it without any accessibility hindrances
  > - The Employee filling out the form will have a fully customized and maintained workstation set to use the settings of their choosing. 
  > - Implementing of this application within the hiring/onboarding process to push the accessibility management onto the workplace, rather than the individuals. 
