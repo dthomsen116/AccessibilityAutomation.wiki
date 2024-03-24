@@ -33,7 +33,9 @@ The main goal of this sprint is to create the main driver file that will incorpo
     - Requesting an additional drive for VM storage as there will be multiple clones within a testing environment
     - [Creating/SysPrepping](https://github.com/dthomsen116/AccessibilityAutomation/wiki/SYSPRP) the Base Windows 10 template to be cloned. (This was done previous however I am no longer using the same hypervisor and it was lost within the transfer)
     - Updating the [Modules File](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Driver-File-Modules-Needed)
- 
+  - **Update 4:**
+    -  Created the function that generates the script that will be run for customization for each device. Still needs some fine tuning but it is mostly done with fine tuning done.
+    - After this is finalized and creates working scripts, then I can begin creating the ansible script to add it to the startup folder so it runs then deletes itself. Would also like to build the Invoke Commands into ansible to unify all of the commands being remotely run. 
 ## Sprint-Specific Tasks
 
 - **Task 1:** Create CSV Script
