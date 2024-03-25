@@ -42,10 +42,10 @@ The main goal of this sprint is to create the main driver file that will incorpo
 - **Task 2:** Integrate that CSV into a deployment script
 - **Task 3:** Create a Driver file that unites all of the scripts and runs everything fluidly.
 - **Task 4:** Error corrections and Error Handling within the scripts.
-- **Task 4:** 
-- **Task 4:** 
-- **Task 4:** 
-- **Task 4:**  
+- **Task 5:** Creating the function for creation of customized script
+- **Task 6:** Fix this function to work without issue
+- **Task 7:** Use Ansible to drop the file in the startup folder and reboot the box
+- **Task 8:** Clean up application so that Week 4 can be focused on polish. 
 
 
 ## Reflection
