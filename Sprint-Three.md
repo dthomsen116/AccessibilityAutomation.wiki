@@ -41,7 +41,11 @@ The main goal of this sprint is to create the main driver file that will incorpo
 - **Task 1:** Create CSV Script
 - **Task 2:** Integrate that CSV into a deployment script
 - **Task 3:** Create a Driver file that unites all of the scripts and runs everything fluidly.
-- **Task 4:** Error corrections and Error Handling within the scripts. 
+- **Task 4:** Error corrections and Error Handling within the scripts.
+- **Task 4:** 
+- **Task 4:** 
+- **Task 4:** 
+- **Task 4:**  
 
 
 ## Reflection
