@@ -25,6 +25,11 @@
     - (re)Created and Sysprepped a windows base image for testing the full scripts
     - Edit Clone function to use the new base snapshot
 
+
+ # Commits:
+
+[4/3]: [Link](https://github.com/dthomsen116/AccessibilityAutomation/commit/c545abd7c3ceba2705b520892afe10d6d6eeebb7)
+
   - **Week 2:**
     - Testing, testing, testing!
   - ...
