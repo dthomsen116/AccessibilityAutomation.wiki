@@ -1,10 +1,10 @@
-# Sprint 4 - [GPO and Polish]
+# Sprint 4 - [Fixing and Polishing]
 
 ## Overview
 
-- **Start Date:** [Start Date]
-- **End Date:** [End Date]
-- **Duration:** [Number of Weeks]
+- **Start Date:** [4/1/2024 (no joke!)]
+- **End Date:** [4/21/24]
+- **Duration:** [3 Weeks]
 
 ## Kickoff Meeting
 
@@ -19,7 +19,9 @@
 
 - **Weekly Updates:**
   - **Week 1:**
-    - [Brief summary of achievements and challenges]
+    - Created/Redid the Runner file to be more clear, concise, and responsive
+    - Added some functionality to the modules. 
+    - Work on fixing the RegKey Edits to ensure full functionality 
   - **Week 2:**
     - [Brief summary of achievements and challenges]
   - ...
