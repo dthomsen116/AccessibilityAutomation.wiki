@@ -22,8 +22,11 @@
     - Created/Redid the Runner file to be more clear, concise, and responsive
     - Added some functionality to the modules. 
     - Work on fixing the RegKey Edits to ensure full functionality 
+    - (re)Created and Sysprepped a windows base image for testing the full scripts
+    - Edit Clone function to use the new base snapshot
+
   - **Week 2:**
-    - [Brief summary of achievements and challenges]
+    - Testing, testing, testing!
   - ...
   - **Week n:**
     - [Brief summary of achievements and challenges]
