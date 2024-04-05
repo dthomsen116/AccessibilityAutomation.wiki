@@ -6,14 +6,16 @@
 - **End Date:** [4/21/24]
 - **Duration:** [3 Weeks]
 
-## Kickoff Meeting
+## Objectives
+ - [x] Translate the commands to apply settings
+  > - Going to create .reg files rather than a ps1 script as it works more reliably and .ps1 was giving me issues. 
+  > - [VERY Helpful Site for learning this](https://www.tenforums.com/tutorials/)
+  > - Commit [RegEdits](https://github.com/dthomsen116/AccessibilityAutomation/commit/586aaf4fcc5812538c7264a14184e04827368dff)
+ - [ ] Create an Ansible Script to run the script, create a user, and add to the AD
+ - [ ] GPO / Permissions for Files. 
+ - [ ] Clean up / Editing
 
-- **Date:** [Kickoff Meeting Date]
-- **Agenda:**
-  - Introduction to Sprint Goals and Objectives
-  - Review of Sprint Backlog
-  - Assigning Roles and Responsibilities
-  - Q&A
+
 
 ## Progress Reports
 
