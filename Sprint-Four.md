@@ -5,6 +5,7 @@
 - **Start Date:** [4/1/2024 (no joke!)]
 - **End Date:** [4/21/24]
 - **Duration:** [3 Weeks]
+- **Goal:** [Finish this Project and ensure a working application to demo as a Proof of Concept]
 
 ## Objectives
  - [x] Translate the commands to apply settings
