@@ -34,6 +34,7 @@
     - Testing, testing, testing!
     - Fixed Reg Key edit for scaling
     - Working to fix OSK reg key.
+    - Creating the ansible script to name, domain join, create domain user, and run the script. 
   - ...
   - **Week n:**
     - [Brief summary of achievements and challenges]
