@@ -32,6 +32,8 @@
 
   - **Week 2:**
     - Testing, testing, testing!
+    - Fixed Reg Key edit for scaling
+    - Working to fix OSK reg key.
   - ...
   - **Week n:**
     - [Brief summary of achievements and challenges]
