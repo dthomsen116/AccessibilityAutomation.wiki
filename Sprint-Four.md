@@ -35,7 +35,10 @@
     - Fixed Reg Key edit for scaling
     - Working to fix OSK reg key.
     - Creating the ansible script to name, domain join, create domain user, and run the script. 
-  - ...
+  - **Week 3:**
+    - Finalizing the Creation Script for Reg keys (going worse than I had planned. Doesn't want to work properly so this has been a headache to work with.
+    - Once this script is done, all that is left is creation of a Prep Script that can be used to create a user, add it to the domain, and run the customization.
+    - Side note: Doing this on linux based systems would definitely be easier on the back end, however this causes issues with the users who have not interfaced with linux before. I believe that adding linux functionality to this would not be too difficult, however it will not fit within the time scope that is set. 
   - **Week n:**
     - [Brief summary of achievements and challenges]
 
