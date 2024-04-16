@@ -53,11 +53,7 @@
 
 ## Demonstration
 
-- **Date:** [Demonstration Date]
-- **Agenda:**
-  - Presentation of Completed Tasks
-  - Live Demonstration (if applicable)
-  - Feedback and Q&A
+[Test Run here before script is being invoked](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Test-Run-Through-Examples:)
 
 ## Reflection
 
