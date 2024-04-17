@@ -12,7 +12,8 @@
   > - Going to create .reg files rather than a ps1 script as it works more reliably and .ps1 was giving me issues. 
   > - [VERY Helpful Site for learning this](https://www.tenforums.com/tutorials/)
   > - Commit [RegEdits](https://github.com/dthomsen116/AccessibilityAutomation/commit/586aaf4fcc5812538c7264a14184e04827368dff)
- - [ ] Create an Ansible Script to run the script, create a user, and add to the AD
+ -  X  Create an Ansible Script to run the script, create a user, and add to the AD
+ - [x] Invoke the Script instead as it is better for one at a time scripts.
  - [ ] GPO / Permissions for Files. 
  - [ ] Clean up / Editing
 
