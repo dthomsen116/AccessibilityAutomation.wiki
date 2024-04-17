@@ -54,4 +54,15 @@ BTS:: This is a .reg file that is created to alter registry keys on the device t
 ![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/7463a5c9-95d0-4cc0-8ec7-0ccd5597f14d)
 
 
+7: The good news: Powershell scripts work through invoke commands so its possible to rewrite the reg keys to be individual powershell scripts and run them that way:
+
+ - Downside: repeating creds...
+
+![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/9a179914-77ed-43c9-a70f-e16f4a04d86a)
+
+![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/1389d464-9d39-4d6f-8e96-b94be50236f5)
+
+
+
+
 
