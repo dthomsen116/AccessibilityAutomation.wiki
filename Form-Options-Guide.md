@@ -70,11 +70,7 @@ The values in the "Define Values" section are able to be changed according to th
 ![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/50a8a24a-1516-4501-bf41-43c6e504406b)
 
 
-### Links: 
-- []() 
-
 ## On Screen Keyboard (OSK)
-
 
 ### Links: 
 - [Microsoft Link](https://support.microsoft.com/en-us/windows/use-the-on-screen-keyboard-osk-to-type-ecbb5e08-5b4e-d8c8-f794-81dbf896267a#ID0EBBD=Windows_10) 
@@ -82,7 +78,6 @@ The values in the "Define Values" section are able to be changed according to th
 ## Screenshots
 
 ![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/55485254-40d7-4938-8495-c1cb406bdbaf) 
-
 
 ## Dark Mode
 
