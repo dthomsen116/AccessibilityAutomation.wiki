@@ -94,7 +94,7 @@ Dark Mode:
 
 ![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/bc4e80f2-e581-40e9-9bde-73465ac1f6fc)
 
-# Visual Audio Alerts*
+# Visual Audio Alerts
 
 Lastly is the use of Visual Audio Alerts. This is a tool that is used in order to change the audio alerts into a visual alert such as a screen flash or a window flash. Screenshots of this are quite difficult to take, but read the links below for more information. 
 
@@ -105,3 +105,7 @@ Lastly is the use of Visual Audio Alerts. This is a tool that is used in order t
 [Regedit Info](https://www.tenforums.com/tutorials/71209-turn-off-sound-sentry-visual-notifications-windows-10-a.html)
 
 ![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/32a14e69-a7bb-44bf-b3aa-5ca89f6bbd68)
+
+## Languages
+
+
