@@ -41,8 +41,10 @@
     - Additionally, I have been working a lot with Linux [DotFiles](https://github.com/dthomsen116/DotFiles) in order to better understand system customization. This has actually vastly helped with my understanding of config files, however, this knowledge needs to be ported to a windows environment where this is all pretty different. 
     - Once this script is done, all that is left is creation of a Prep Script that can be used to create a user, add it to the domain, and run the customization.
     - Side note: Doing this on linux based systems would definitely be easier on the back end, however this causes issues with the users who have not interfaced with linux before. I believe that adding linux functionality to this would not be too difficult, however it will not fit within the time scope that is set. 
-  - **Week n:**
-    - [Brief summary of achievements and challenges]
+  - **Week 4:**
+    - [Form Options Guide](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Form-Options-Guide)
+    - [Early Test Run, Soon to be updated](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Test-Run-Through-Examples)
+
 
 ## Sprint-Specific Tasks
 
@@ -54,7 +56,7 @@
 
 ## Demonstration
 
-[Test Run here before script is being invoked](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Test-Run-Through-Examples:)
+[Test Run here before script is being invoked](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Test-Run-Through-Examples)
 
 ## Reflection
 
