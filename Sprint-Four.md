@@ -61,5 +61,3 @@ Report Example:
 
 
 ---
-
-**Note:** Adjust the placeholders ([...]) with the specific details for each section. Feel free to add or modify sections as needed for your project.
