@@ -56,25 +56,9 @@
 [Code Walkthrough](https://drive.google.com/file/d/1f8sPefUAdRWYDunTE_zzLiJdgm8X6e7x/view?usp=sharing)
 
 Report Example:
+
 ![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/146b9dc8-dd3e-4695-8fd5-a87c5741e2a2)
 
-## Reflection
-
-- **Successes:**
-  - [List of successful outcomes]
-- **Challenges:**
-  - [List of challenges faced]
-- **Improvements for Next Sprint:**
-  - [Suggestions for improvement]
-
-## Conclusion
-
-- **Lessons Learned:**
-  - [Key takeaways from the sprint]
-- **Next Steps:**
-  - [Plans for the next sprint]
-- **Acknowledgments:**
-  - [Recognition for team members' efforts]
 
 ---
 
