@@ -49,7 +49,7 @@
 
 ## Demonstration
 
-[Early Test Run here before script is being invoked](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Test-Run-Through-Examples)
+[Early Test Run here before script is being invoked](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Test-Run-Through-Examples:)
 
 [Working Demo Of Core Mechanics](https://drive.google.com/file/d/1687ZEoKB7iSaZYYIOQUcbo0O88SFbhLO/view?usp=sharing)
 
