@@ -47,18 +47,13 @@
     - [4/17 Commit](https://github.com/dthomsen116/AccessibilityAutomation/commit/c44d562f11cee35494a08e2424ce083552353056)
 
 
-## Sprint-Specific Tasks
-
-- **Task 1:** [Description of Task 1]
-- **Task 2:** [Description of Task 2]
-- **Task 3:** [Description of Task 3]
-- ...
-- **Task n:** [Description of Task n]
-
 ## Demonstration
 
-[Test Run here before script is being invoked](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Test-Run-Through-Examples)
+[Early Test Run here before script is being invoked](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Test-Run-Through-Examples)
 
+[Working Demo Of Core Mechanics](https://drive.google.com/file/d/1687ZEoKB7iSaZYYIOQUcbo0O88SFbhLO/view?usp=sharing)
+
+[Code Walkthrough]( Not Posted Yet )
 ## Reflection
 
 - **Successes:**
