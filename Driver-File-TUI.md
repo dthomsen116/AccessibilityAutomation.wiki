@@ -20,6 +20,7 @@ This function runs the runner file as seen in the demo video seen [HERE](https:/
 
 ![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/22bc010c-d26a-4fcb-bb45-ab1d25dfcb59)
 
+### Exit
 
-
+This will close out of the interface as well as logging the user out of the session to avoid any issues with the next use.
 
