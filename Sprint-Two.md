@@ -51,3 +51,18 @@ Gathering responses from Google Forms as a Google Sheet and creating a script to
 Must be sanitized and stored as firstname_lastname.csv
 
 ![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/57130317-7758-40cc-b39b-147f09f60fb0)
+
+## Reflection
+
+- **Successes:**
+  - Created Modules
+  - Create runner file for clone creation and config
+- **Challenges/Needs to be done.:**
+  - Driver File needs to be put together and the settings changing function needs to be created.
+  - AD A Records are created, need to include PTR record. 
+  - Create a User/temp. password.
+  - Integrate the Runner Script into the Driver file
+- **Improvements for Next Sprint:**
+  - Implement GP and permissions and manage cleanup
+  - Polish and clean up 
+  - Report Creation
