@@ -51,12 +51,6 @@
 - [ ] **Task 7:** [Migrate to a Virtual Server. ]
 - [ ] **Task 8:** [Clean up and final touches]
 
-## Demonstration
-
-- **Date:** [TBD]
-- **Agenda:**
-  - Link will be here
-
 ## Reflection
 
 - **Successes:**
