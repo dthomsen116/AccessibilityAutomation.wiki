@@ -39,6 +39,6 @@
 
 | Sprint | Link |
 | --- | --- |
-| SYS-480 Automation Skills | (https://github.com/dthomsen116/SYS-480)| 
-|Sources Used Document|(https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Other/Sources.md)|
+| SYS-480 Automation Skills | [480](https://github.com/dthomsen116/SYS-480)| 
+|Sources Used Document| [Sources](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Other/Sources.md)|
 
