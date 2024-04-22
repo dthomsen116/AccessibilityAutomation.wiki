@@ -45,7 +45,8 @@
     - [Form Options Guide](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Form-Options-Guide)
     - [Early Test Run, Soon to be updated](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Test-Run-Through-Examples)
     - [4/17 Commit](https://github.com/dthomsen116/AccessibilityAutomation/commit/c44d562f11cee35494a08e2424ce083552353056)
-
+    - [Final Functionalty update](https://github.com/dthomsen116/AccessibilityAutomation/commit/e91479402846b880b5543350e78c29e3b6c4f34f)
+    - [Clean Up](https://github.com/dthomsen116/AccessibilityAutomation/commit/df08a38cf1a9bcceacb0c841101fd1da540b8253)
 
 ## Demonstration
 
