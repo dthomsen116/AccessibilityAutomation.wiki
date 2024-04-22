@@ -55,14 +55,15 @@ Must be sanitized and stored as firstname_lastname.csv
 ## Reflection
 
 - **Successes:**
-  - Created Modules
-  - Create runner file for clone creation and config
+  - Create the Google Sheets parser ([CollectSchhets.py](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Capstone-Utils/CollectSheets.py))
+  - Integrate Google forms to create the data that is then collected into google sheets. 
+  - Gather information from the Sheets and convert it into a datatype that is usable (CSV)
+  - Create the file for each user after form submission
+
 - **Challenges/Needs to be done.:**
-  - Driver File needs to be put together and the settings changing function needs to be created.
-  - AD A Records are created, need to include PTR record. 
-  - Create a User/temp. password.
-  - Integrate the Runner Script into the Driver file
+  - Ran into basic syntax issues figuring out how to use the Google API but was not too hard to troubleshoot. 
+  - Issue with cached inputs, the process to "cleanse" the sheets is quite a headache. Cant just edit the file and delete the entries so you must delete the sheets and recreate it after erasing the entries. 
+
 - **Improvements for Next Sprint:**
-  - Implement GP and permissions and manage cleanup
-  - Polish and clean up 
-  - Report Creation
+  - Ensure the CSV is clean to be utilized in environment rollout.
+  - Make sure the parser can be ran alongside the script without issue or headache.
