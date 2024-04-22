@@ -1,6 +1,6 @@
 <div align="center">
 
-# Automating Accessibility Capstone Wiki
+# Automating Accessibility Capstone Main Directory
 
 </div>
 
