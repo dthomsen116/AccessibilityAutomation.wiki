@@ -60,5 +60,29 @@ Report Example:
 
 ![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/146b9dc8-dd3e-4695-8fd5-a87c5741e2a2)
 
-
 ---
+
+## Reflection
+
+- **Successes:**
+  - Finished the Scripts to edit functions
+  - Finished the Runner File to run the functions
+  - Finished the Driver File
+  - Github Clean up
+  - Code Clean up
+  - Demo Videos
+
+- **Challenges/Needs to be done:**
+  - Multiple different settings had difficulties working properly
+    - Cortana
+    - High Contrast
+    - Sticky Keys
+    - Captions
+
+- **Improvements / What I wish I could have added:**
+  - Improvements
+    - Small coding issues that cause some issues with indexing (very minor issues but they are all much easier to see as the author)
+    - I would have liked to include a script that creates the User, adds them to a group, and joins the computer to the domain, however I have run out of time to develop and test this for submission. 
+    - Additionally I would have liked to add a GUI that would be more interactive or easy to interface with, but a TUI gets the job done.
+    - Lastly, knowing that the application would be run by an IT admin working with the user, I would have liked to change the way the form is formatted within the code as they will likely not be filling out the form on the same computer as the admin. 
+
