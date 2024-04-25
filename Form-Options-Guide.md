@@ -1,9 +1,3 @@
-# How does this work
-
-# How would this be implemented
-
-
-
 # Form Assistance
 
 ## Narrator
@@ -107,5 +101,18 @@ Lastly is the use of Visual Audio Alerts. This is a tool that is used in order t
 ![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/32a14e69-a7bb-44bf-b3aa-5ca89f6bbd68)
 
 ## Languages
+
+This option was added to allow users to specify which language layouts are added to the machine based on user preference. I have included the most common windows language packs but more are available and able to be added with relative ease.
+
+[Microsoft Link](https://support.microsoft.com/en-us/windows/choose-language-settings-for-your-keyboard-websites-and-apps-63365a5d-0c1d-bdd1-247f-c83b0e73d834#WindowsVersion=Windows_10)
+
+![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/fd8fe0d5-1368-4d47-bed7-b7d0bbd1f1a5)
+
+
+## Additional Configurations
+
+This option was included to give the user a chance to ask for any specific software or hardware they may need. This can be anything from a Screen-reader software, a Braille keyboard, A pair of headphones for workstation use, etc. Anything that the user may need can be entered and installed manually after base configuration. 
+
+
 
 
