@@ -1,5 +1,7 @@
 # How does this work
 
+Please read [the Use Case](https://github.com/dthomsen116/AccessibilityAutomation?tab=readme-ov-file#use-case) in order to understand how this application is meant to be utilized. 
+
 # Functionality 
 
 ## The driver file has four main functionalities:
