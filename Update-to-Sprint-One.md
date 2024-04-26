@@ -11,7 +11,7 @@
 
 - **Daily/Nightly Updates:**
   - **Day 1:**
-    - [SysPrep](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/SYS480%20-%20Milestone%202%20AD.pdf) of HyperV Server where capstone environment will be hosted. 
+    - [SysPrep](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Other/SYS480%20-%20Milestone%202%20AD.pdf) of HyperV Server where capstone environment will be hosted. 
   - **Day 2/3:**
     - Worked with administration to work through a second migration as I was still having issues
     - Hyper-V was not worth this trouble so after talking with Ryan Gillen, I was able to commandeer a spare ESXI that was having issues during [SYS-480](https://github.com/dthomsen116/SYS-480).
