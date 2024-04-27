@@ -55,7 +55,7 @@ Must be sanitized and stored as firstname_lastname.csv
 ## Reflection
 
 - **Successes:**
-  - Create the Google Sheets parser ([CollectSchhets.py](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Capstone-Utils/CollectSheets.py))
+  - Create the Google Sheets parser ([CollectSheets.py](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Capstone-Utils/CollectSheets.py))
   - Integrate Google forms to create the data that is then collected into google sheets. 
   - Gather information from the Sheets and convert it into a datatype that is usable (CSV)
   - Create the file for each user after form submission
