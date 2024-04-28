@@ -33,11 +33,3 @@
 | Project Board | [Project Board Link](https://github.com/users/dthomsen116/projects/5/views/1)|
 | Mind Map | [Mind Map Link](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/MindMap.pdf)|
 |Network Assignments | [Network Assignments Link](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Other/Assignment%20tracker.xlsx)
-
-## Sources
-
-| Sprint | Link |
-| --- | --- |
-| SYS-480 Automation Skills | [480](https://github.com/dthomsen116/SYS-480)| 
-|Sources Used Document| [Sources](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Other/Sources.md)|
-
