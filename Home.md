@@ -31,6 +31,6 @@
 |First Capstone Project Idea |[Databasing and Digital Accessibility](https://github.com/dthomsen116/Capstone23-24) |
 |Automation Accessibility Home Page | [Wiki Link](https://github.com/dthomsen116/AccessibilityAutomation) |
 | Project Board | [Project Board Link](https://github.com/users/dthomsen116/projects/6)|
-| Mind Map | [Mind Map Link](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/MindMap.pdf)|
+| Mind Map | [Mind Map Link](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Other/MindMap.pdf)|
 |Network Assignments | [Network Assignments Link](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Other/Assignment%20tracker.xlsx)
 | Capstone Report | [Capstone Report Link](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Other/Thosmen_Capstone_Report.pdf)
