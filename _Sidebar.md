@@ -7,6 +7,13 @@
 
 > ### [Main Directory](https://github.com/dthomsen116/AccessibilityAutomation/wiki)
 
+
+# Assistance
+
+> ### [Form Information](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Form-Options-Guide)
+> ### [TUI Information](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Driver-File-TUI)
+
+
 # Sprints
 
 > ### [Sprint One](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Sprint-One)
@@ -26,3 +33,5 @@
 
 > ### [Project Board](https://github.com/users/dthomsen116/projects/6)
 > ### [Original Capstone Idea](https://github.com/dthomsen116/Capstone23-24)
+> ### [Proof of Concept Warning](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Proof-Of-Concept-Warning)
+
