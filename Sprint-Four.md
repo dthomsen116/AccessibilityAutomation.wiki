@@ -15,7 +15,7 @@
  -  X  Create an Ansible Script to run the script, create a user, and add to the AD
  - [x] Invoke the Script instead as it is better for one at a time scripts.
  - [ ] GPO / Permissions for Files. 
- - [ ] Clean up / Editing
+ - [x] Clean up / Editing
 
 
 
