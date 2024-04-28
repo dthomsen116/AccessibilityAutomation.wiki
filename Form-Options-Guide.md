@@ -58,7 +58,7 @@ The values in the "Define Values" section are able to be changed according to th
 ## Magnifier
 
 ### Links: 
-- [Microsoft Link](https://support.microsoft.com/en-us/windows/use-magnifier-to-make-things-on-the-screen-easier-to-see-414948ba-8b1c-d3bd-8615-0e5e32204198) 
+- [Microsoft Link](https://support.microsoft.com/en-us/windows/use-magnifier-to-make-things-on-the-screen-easier-to-see-414948ba-8b1c-d3bd-8615-0e5e32204198#WindowsVersion=Windows_10) 
 
 ## Screenshots:
 ![image](https://github.com/dthomsen116/AccessibilityAutomation/assets/71229951/50a8a24a-1516-4501-bf41-43c6e504406b)
