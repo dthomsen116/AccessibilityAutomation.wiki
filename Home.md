@@ -21,7 +21,7 @@
 | --- | --- |
 | Early test run of the script | [Early Test Run here before script is being invoked](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Test-Run-Through-Examples:) |
 | Runner File Working | [Working Demo Of Core Mechanics](https://drive.google.com/file/d/1687ZEoKB7iSaZYYIOQUcbo0O88SFbhLO/view?usp=sharing) |
-| Code Explaination | [Code Walkthrough](https://drive.google.com/file/d/1f8sPefUAdRWYDunTE_zzLiJdgm8X6e7x/view?usp=sharing) |
+| Code Explanation | [Code Walkthrough](https://drive.google.com/file/d/1f8sPefUAdRWYDunTE_zzLiJdgm8X6e7x/view?usp=sharing) |
 | Update Video | [TUI and Additional Features](https://drive.google.com/file/d/1-xQ6J1UnvMvb1E0pHNPhIOtesmufyh8t/view?usp=sharing)
 
 ## Other Links
@@ -33,3 +33,4 @@
 | Project Board | [Project Board Link](https://github.com/users/dthomsen116/projects/5/views/1)|
 | Mind Map | [Mind Map Link](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/MindMap.pdf)|
 |Network Assignments | [Network Assignments Link](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Other/Assignment%20tracker.xlsx)
+| Capstone Report | [Capstone Report Link](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Other/Thosmen_Capstone_Report.pdf)
