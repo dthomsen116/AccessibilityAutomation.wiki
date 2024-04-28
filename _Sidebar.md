@@ -1,7 +1,6 @@
 # Automating Accessibility Home Page
 
 > ### [Home Page](https://github.com/dthomsen116/AccessibilityAutomation)
-
 > ### [Final Report](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Other/Thosmen_Capstone_Report.pdf)
 
 # Automating Accessibility Main Directory
