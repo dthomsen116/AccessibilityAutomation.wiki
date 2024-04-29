@@ -4,6 +4,8 @@
 
 </div>
 
+<Made by David Thomsen>
+
 <div align="center">
 
 ## Sprints
@@ -15,6 +17,8 @@
 | Sprint 3: Invoking and Environment Rollout | [Link for Sprint Three](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Sprint-Three)|
 | Sprint 4: Fixing and Polish | [Link for Sprint Four](https://github.com/dthomsen116/AccessibilityAutomation/wiki/Sprint-Four) |
 
+<Made by David Thomsen>
+
 ## Code
 |Code|Link|
 |--|--|
@@ -23,6 +27,7 @@
 | Driver File |[Driver File](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Capstone-Utils/capDriver.ps1)|
 | Sheet Collection |[Sheet Collection](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Capstone-Utils/CollectSheets.py)|
 
+<Made by David Thomsen>
 
 ## Working Demo Links: 
 
@@ -32,6 +37,8 @@
 | Runner File Working | [Working Demo Of Core Mechanics](https://drive.google.com/file/d/1687ZEoKB7iSaZYYIOQUcbo0O88SFbhLO/view?usp=sharing) |
 | Code Explanation | [Code Walkthrough](https://drive.google.com/file/d/1f8sPefUAdRWYDunTE_zzLiJdgm8X6e7x/view?usp=sharing) |
 | Update Video | [TUI and Additional Features](https://drive.google.com/file/d/1-xQ6J1UnvMvb1E0pHNPhIOtesmufyh8t/view?usp=sharing)
+
+<Made by David Thomsen>
 
 ## Other Links
 
@@ -43,3 +50,5 @@
 | Mind Map | [Mind Map Link](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Other/MindMap.pdf)|
 |Network Assignments | [Network Assignments Link](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Other/Assignment%20tracker.xlsx)
 | Capstone Report | [Capstone Report Link](https://github.com/dthomsen116/AccessibilityAutomation/blob/main/Other/Thomsen_Capstone_Report.pdf)
+
+<Made by David Thomsen>
